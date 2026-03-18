@@ -1,0 +1,6 @@
+Ticker,Num_Windows,Transitions,Transition_Rate,Entropy,Dominant_Regime_Fraction
+AAPL,57,34,0.5965,1.745,0.4211
+AMZN,57,27,0.4737,1.8908,0.4035
+GOOGL,57,25,0.4386,1.8529,0.3684
+MSFT,57,25,0.4386,1.6377,0.5088
+SPY,57,19,0.3333,1.1931,0.7193
